@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+ollama
+chromadb
+beautifulsoup4
+requests
+pydantic
+pydantic-settings
+python-dotenv
+mcp
+pytest
+streamlit

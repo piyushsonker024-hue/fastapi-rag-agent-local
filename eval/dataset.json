@@ -1,0 +1,74 @@
+[
+  {
+    "question": "How do I create a GET endpoint in FastAPI?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/first-steps/"]
+  },
+  {
+    "question": "How do I declare path parameters in FastAPI?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/path-params/"]
+  },
+  {
+    "question": "How do I declare query parameters in FastAPI?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/query-params/"]
+  },
+  {
+    "question": "How do I send a JSON request body in FastAPI?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/body/"]
+  },
+  {
+    "question": "How do I add validation to query parameters like minimum length?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/query-params-str-validations/"]
+  },
+  {
+    "question": "How do I read cookies in a FastAPI request?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/cookie-params/"]
+  },
+  {
+    "question": "How do I read custom headers in a FastAPI request?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/header-params/"]
+  },
+  {
+    "question": "How do I control which fields are returned using a response model?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/response-model/"]
+  },
+  {
+    "question": "How do I raise a custom HTTP error in FastAPI?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/handling-errors/"]
+  },
+  {
+    "question": "How do I use dependency injection in FastAPI?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/dependencies/"]
+  },
+  {
+    "question": "How do I set up OAuth2 password authentication in FastAPI?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/security/first-steps/"]
+  },
+  {
+    "question": "How do I add custom middleware to a FastAPI app?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/middleware/"]
+  },
+  {
+    "question": "How do I enable CORS in FastAPI?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/cors/"]
+  },
+  {
+    "question": "How do I organize a large FastAPI app with multiple files and routers?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/bigger-applications/"]
+  },
+  {
+    "question": "How do I run background tasks after returning a response in FastAPI?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/background-tasks/"]
+  },
+  {
+    "question": "How do I write tests for a FastAPI application?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/testing/"]
+  },
+  {
+    "question": "How do I implement WebSockets in FastAPI?",
+    "expected_sources": ["https://fastapi.tiangolo.com/advanced/websockets/"]
+  },
+  {
+    "question": "How do I connect FastAPI to a SQL database?",
+    "expected_sources": ["https://fastapi.tiangolo.com/tutorial/sql-databases/"]
+  }
+]

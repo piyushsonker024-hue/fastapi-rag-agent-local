@@ -1,0 +1,14 @@
+.venv
+__pycache__
+*.pyc
+.env
+.git
+.gitignore
+.DS_Store
+data/chroma
+data/ingestion_manifest.json
+tests
+.pytest_cache
+eval
+README.md
+CLAUDE.md
