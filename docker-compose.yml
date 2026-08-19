@@ -16,6 +16,15 @@ services:
       RERANK_CANDIDATE_MULTIPLIER: "4"
       RATE_LIMIT_MAX_REQUESTS: "30"
       RATE_LIMIT_WINDOW_SECONDS: "60"
+      SEMANTIC_WEIGHT: "0.7"
+      LEXICAL_WEIGHT: "0.3"
+      RERANKER_BACKEND: hybrid
+      MAX_AGENT_ITERATIONS: "3"
+      MIN_RELEVANCE_SCORE: "0.3"
+      MIN_EVIDENCE_CHUNKS: "2"
+      EVIDENCE_LLM_JUDGE: "false"
+      MAX_CITATION_REGENERATION_ATTEMPTS: "1"
+      MAX_CONVERSATION_MESSAGES: "10"
     volumes:
       - ./data:/app/data
     extra_hosts:

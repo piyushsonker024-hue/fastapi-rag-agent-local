@@ -1,5 +1,12 @@
 # FastAPI RAG Agent — Claude Code Instructions
 
+> **Status note**: this file records the original phased build plan (Phases 1-8
+> below), and the project has since grown past it into a genuinely agentic system
+> (iterative agent loop, hybrid retrieval, citation validation, streaming - see
+> `README.md` §1 "Architecture" for the current design). Kept as-is for historical
+> context rather than rewritten, since the phased approach and architecture rules
+> below are still accurate guidance for how this codebase is organized and extended.
+
 ## Project Overview
 
 Build a local-first RAG (Retrieval-Augmented Generation) agent inspired by the architecture of the reference repository:
